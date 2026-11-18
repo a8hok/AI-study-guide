@@ -40,6 +40,9 @@
 - [https://www.freecodecamp.org/news/openclaw-full-tutorial-for-beginners](https://www.freecodecamp.org/news/openclaw-full-tutorial-for-beginners)<br>
 - [https://faun.pub/20-free-open-source-ai-tools-to-run-production-grade-agents-without-paying-llm-apis-in-2026-5f1ffdcbcc18](https://faun.pub/20-free-open-source-ai-tools-to-run-production-grade-agents-without-paying-llm-apis-in-2026-5f1ffdcbcc18)<br>
 - [https://www.freecodecamp.org/news/understand-ai-and-neural-networks-by-manually-adjusting-paramaters/](https://www.freecodecamp.org/news/understand-ai-and-neural-networks-by-manually-adjusting-paramaters/)<br>
+- [https://www.freecodecamp.org/news/ai-literacy-for-everybody/](https://www.freecodecamp.org/news/ai-literacy-for-everybody/)<br>
+
+  
 
 ## Deepseek
 - [https://www.freecodecamp.org/news/how-to-use-deepseek-r1/](https://www.freecodecamp.org/news/how-to-use-deepseek-r1/)<br>

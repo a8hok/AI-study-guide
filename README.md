@@ -94,6 +94,7 @@
 - [https://ubuntu.com/blog/rag-workflow-explained?ref=dailydev](https://ubuntu.com/blog/rag-workflow-explained?ref=dailydev)<br>
 - [https://www.apideck.com/blog/building-a-local-rag-chat-app-with-reflex-langchain-huggingface-and-ollama?ref=dailydev](https://www.apideck.com/blog/building-a-local-rag-chat-app-with-reflex-langchain-huggingface-and-ollama?ref=dailydev)<br>
 - [https://www.freecodecamp.org/news/rag-explained-simply-with-a-real-project/](https://www.freecodecamp.org/news/rag-explained-simply-with-a-real-project/)<br>
+- [https://medium.com/@piyushmaurya8577/rag-retrival-augumenation-generation-81e82feaacb0](https://medium.com/@piyushmaurya8577/rag-retrival-augumenation-generation-81e82feaacb0)<br>
 
 ## AI tools
 - [https://blog.scottlogic.com/2025/04/01/making-sense-of-the-ai-developer-tools-ecosystem.html?ref=dailydev](https://blog.scottlogic.com/2025/04/01/making-sense-of-the-ai-developer-tools-ecosystem.html?ref=dailydev)<br>

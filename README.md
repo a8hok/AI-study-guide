@@ -175,3 +175,6 @@
 
 ## AI skills
 - [https://github.com/DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>
+
+## State of AI
+- [https://magazine.sebastianraschka.com/p/the-state-of-llms-2026?via=dailydev](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026?via=dailydev)<br>

@@ -165,6 +165,7 @@
 - [https://github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain)<br>
 - [https://github.com/open-webui/open-webui](https://github.com/open-webui/open-webui)<br>
 - [https://github.com/deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)<br>
+- [https://github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)<br>
 
 ## AI projects
 - [https://www.freecodecamp.org/news/react-project-tutorial-build-an-ai-code-explainer/](https://www.freecodecamp.org/news/react-project-tutorial-build-an-ai-code-explainer/)<br>
